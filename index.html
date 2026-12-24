@@ -4,6 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thiệp cưới Ngọc Phương &amp; Thanh Thảo</title>
+
+<!-- ===== XEM TRƯỚC KHI CHIA SẺ LINK (Zalo, Messenger, Facebook) =====
+     Ảnh chia sẻ: đặt file anh-chia-se.jpg (khoảng 1200x630, dưới 300KB) cùng thư mục với trang. -->
+<meta name="description" content="Gia đình nhà gái trân trọng kính mời bạn đến dự bữa cơm thân mật nhân lễ thành hôn của Ngọc Phương &amp; Thanh Thảo, 17h ngày 18/01/2027.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Thiệp cưới Ngọc Phương &amp; Thanh Thảo">
+<meta property="og:description" content="Bữa cơm thân mật 17h Thứ Hai 18/01/2027 tại nhà gái. Hôn lễ 11h30 Thứ Ba 19/01/2027 tại nhà trai.">
+<meta property="og:image" content="https://phuongthaowedding.github.io/anh-chia-se.jpg">
+<meta property="og:url" content="https://phuongthaowedding.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%238f1d2c' d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z'/%3E%3C/svg%3E">
+
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{--do:#8f1d2c;--hong:#f8e9ea;--chu:#3b2a2c}
@@ -23,19 +36,40 @@ h1{font-size:3rem}h2{font-size:2.1rem;margin-bottom:16px}
 .lich span{line-height:1.2;align-content:center}.lich small{display:block;font-size:.65rem;opacity:.75}
 .lich .ngay{background:var(--do);color:#fff;border-radius:50%;font-weight:600}
 .nha{padding:20px 0;border-top:1px solid #e3c5c8}
+.nha a:not(.nut){color:var(--do);font-weight:600;text-decoration:none}
 .nut,button{display:inline-block;font:inherit;background:var(--do);color:#fff;border:1px solid #fff;padding:10px 24px;border-radius:30px;text-decoration:none;cursor:pointer;margin-top:10px}
 input,select,textarea{width:100%;font:inherit;padding:10px;margin-bottom:10px;border:1px solid #d8b9bc;border-radius:8px}
 #bia{position:fixed;inset:0;z-index:2;background:var(--do);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px}
 #bia .ten{color:#fff;font-size:2.8rem}
+#bia .khach{font-family:'Dancing Script',cursive;font-weight:600;font-size:2.3rem;line-height:1.3;margin:2px 0 6px;overflow-wrap:anywhere}
 #nhac{position:fixed;right:12px;bottom:12px;border-color:#fff}
 [hidden]{display:none!important}
 #cuon{position:fixed;left:12px;bottom:12px}
+
+/* Lời mời + thời gian */
+main b.khach{color:var(--do)}
+.sk{background:#fff;border:1px solid #e3c5c8;border-radius:14px;padding:18px 12px;margin-top:20px}
+.sk small{display:block;font-size:.85rem;color:#7a5a5d;line-height:1.4}
+.sk strong{display:block;font-size:2.4rem;color:var(--do);line-height:1.3;margin:4px 0}
+.sk span{font-size:.95rem}
+.sk-phu{margin-top:14px;padding:14px 12px;border:1px dashed var(--do);border-radius:14px;font-size:.92rem;background:rgba(255,255,255,.55)}
+.sk-phu b{color:var(--do)}
+.chuthich{font-size:.85rem;opacity:.8;margin-top:10px}
+.lich .ngay2{border:2px solid var(--do);border-radius:50%;font-weight:600}
+
+/* Mừng cưới */
+.qr{position:relative;width:190px;aspect-ratio:1;margin:12px auto;border:2px dashed var(--do);border-radius:12px;display:grid;place-items:center;padding:12px;font-size:.85rem;color:#8a6a6d;background:#fff;overflow:hidden}
+.qr img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.tk{font-size:.95rem}
+.tk b{color:var(--do)}
 </style>
 </head>
 <body>
 
 <div id="bia">
-  <p>Trân trọng kính mời bạn đến chung vui</p>
+  <p>Trân trọng kính mời</p>
+  <p class="khach" id="khach-bia">bạn</p>
+  <p>tới dự bữa cơm thân mật nhân lễ thành hôn của hai chúng tôi</p>
   <p class="ten">Ngọc Phương<br>&amp;<br>Thanh Thảo</p>
   <button id="mo">Mở thiệp</button>
 </div>
@@ -45,12 +79,22 @@ input,select,textarea{width:100%;font:inherit;padding:10px;margin-bottom:10px;bo
   <h1>Lễ Thành Hôn</h1>
   <div class="vom" style="background-image:url('anh-bia.jpg')"></div>
   <p class="ten" style="font-size:2.3rem">Ngọc Phương &amp; Thanh Thảo</p>
-  <p>Thứ Ba, ngày 19 tháng 01 năm 2027<br><i>(tức ngày 12 tháng 12 năm Bính Ngọ)</i></p>
+  <p>Chú rể Ngọc Phương · Cô dâu Thanh Thảo</p>
+  <p style="margin-top:8px">Thứ Hai, ngày 18 tháng 01 năm 2027<br><i>(tức ngày 11 tháng 12 năm Bính Ngọ)</i></p>
 </section>
 
 <section style="background:var(--hong)">
   <h2>Lời mời</h2>
-  <p>Từ hai miền thương nhớ, chúng mình về chung một mái nhà. Ngày vui sẽ trọn vẹn hơn khi có bạn đến chung vui và chúc phúc.</p>
+  <p>Gia đình nhà gái trân trọng kính mời <b class="khach">bạn</b> đến dự bữa cơm thân mật nhân lễ thành hôn của hai chúng tôi.</p>
+  <div class="sk">
+    <small>Bữa cơm thân mật<br>tại gia đình nhà gái</small>
+    <strong>17:00</strong>
+    <span>Thứ Hai, 18/01/2027<br><i>(11/12 âm lịch)</i></span>
+  </div>
+  <div class="sk-phu">
+    <b>Hôn lễ</b> của hai họ được tổ chức tại <b>nhà trai</b><br>lúc 11:30 Thứ Ba, 19/01/2027 <i>(12/12 âm lịch)</i>
+  </div>
+  <p style="margin-top:18px">Từ hai miền thương nhớ, chúng mình về chung một mái nhà. Ngày vui sẽ trọn vẹn hơn khi có bạn đến chung vui và chúc phúc.</p>
 </section>
 
 <section>
@@ -65,39 +109,46 @@ input,select,textarea{width:100%;font:inherit;padding:10px;margin-bottom:10px;bo
   <h2>Tháng 01 năm 2027</h2>
   <p>Số nhỏ bên dưới là ngày âm lịch</p>
   <div class="lich" id="lich"><b>T2</b><b>T3</b><b>T4</b><b>T5</b><b>T6</b><b>T7</b><b>CN</b></div>
+  <p class="chuthich">Ngày tô đỏ 18/01: bữa cơm thân mật tại nhà gái<br>Ngày viền đỏ 19/01: hôn lễ tại nhà trai</p>
 </section>
 
 <section class="do">
   <h2>Cùng đếm ngược</h2>
+  <p style="margin-bottom:10px">đến bữa cơm thân mật 17:00 ngày 18/01/2027</p>
   <div class="dem" id="dem"></div>
 </section>
 
 <section>
   <h2>Địa điểm tổ chức</h2>
   <div class="nha">
-    <h3>Nhà Trai</h3>
-    <p>Ông Bùi Quang Phi<br>Bà Bùi Thị Hương</p>
-    <p>Thôn Ngọc - Phú Long - Ninh Bình</p>
-    <a class="nut" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=20.18753871029642,105.78922476547837">Chỉ đường đến nhà trai</a>
-  </div>
-  <div class="nha">
-    <h3>Nhà Gái</h3>
+    <h3>Nhà Gái · nơi tổ chức bữa cơm thân mật</h3>
+    <p><b>17:00 · Thứ Hai, 18/01/2027</b></p>
     <p>Ông Dương Thanh Bình<br>Bà Nguyễn Thị Chính</p>
     <p>Số nhà 41 Phạm Ngũ Lão, TDP Châu Giang,<br>Phường Châu Sơn, Ninh Bình</p>
-    <a class="nut" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=20.501778,105.890722">Chỉ đường đến nhà gái</a>
+    <p>Cô dâu Thanh Thảo: <a href="tel:0777136201">0777136201</a></p>
+    <a class="nut" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=41+Ph%E1%BA%A1m+Ng%C5%A9+L%C3%A3o%2C+T%E1%BB%95+d%C3%A2n+ph%E1%BB%91+Ch%C3%A2u+Giang%2C+Ph%C6%B0%E1%BB%9Dng+Ch%C3%A2u+S%C6%A1n%2C+Ninh+B%C3%ACnh">Chỉ đường đến nhà gái</a>
+  </div>
+  <div class="nha">
+    <h3>Nhà Trai · nơi tổ chức Hôn lễ</h3>
+    <p><b>11:30 · Thứ Ba, 19/01/2027</b></p>
+    <p>Ông Bùi Quang Phi<br>Bà Bùi Thị Hương</p>
+    <p>Thôn Ngọc - Phú Long - Ninh Bình</p>
+    <p>Chú rể Ngọc Phương: <a href="tel:0847365999">0847365999</a></p>
+    <a class="nut" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=20.18753871029642,105.78922476547837">Chỉ đường đến nhà trai</a>
   </div>
 </section>
 
+<!-- ===== MỪNG CƯỚI =====
+     Để hiện QR: lưu ảnh QR thành qr-codau.png cùng thư mục với trang.
+     Chưa có ảnh thì khung nét đứt sẽ hiện chữ hướng dẫn. Điền thông tin tài khoản vào các dòng bên dưới. -->
 <section style="background:var(--hong)">
-  <h2>Xác nhận tham dự</h2>
-  <form id="form">
-    <input name="ten" placeholder="Họ và tên" required>
-    <select name="thamdu"><option>Tôi sẽ tham dự</option><option>Rất tiếc, tôi không thể đến</option></select>
-    <select name="nha"><option>Khách nhà trai</option><option>Khách nhà gái</option></select>
-    <textarea name="loichuc" rows="3" placeholder="Lời chúc gửi cô dâu chú rể"></textarea>
-    <button>Gửi xác nhận</button>
-    <p id="kq" role="status"></p>
-  </form>
+  <h2>Mừng cưới</h2>
+  <p>Sự hiện diện của bạn là niềm vui lớn nhất. Nếu muốn gửi lời chúc qua chuyển khoản, bạn có thể dùng mã QR dưới đây.</p>
+  <div class="nha" style="margin-top:20px">
+    <h3>Cô dâu Thanh Thảo</h3>
+    <div class="qr"><img src="qr-codau.png" alt="Mã QR mừng cưới cô dâu" onerror="this.remove()"><span>Chèn ảnh QR<br>(qr-codau.png)</span></div>
+    <p class="tk">Ngân hàng: <b>[TECHCOMBANK]</b><br>Số tài khoản: <b>[1903 9845 3020 19]</b><br>Chủ tài khoản: <b>[DUONG THI THANH THAO]</b></p>
+  </div>
 </section>
 
 <section class="do">
@@ -111,9 +162,13 @@ input,select,textarea{width:100%;font:inherit;padding:10px;margin-bottom:10px;bo
 <button id="nhac" hidden>Tắt nhạc</button>
 
 <script>
-// Dán link Google Apps Script vào đây để nhận xác nhận tham dự
-const LINK_NHAN = "";
 const $ = id => document.getElementById(id);
+
+// Tên khách lấy từ link, ví dụ  ...?khach=Anh Nam
+const khach = (new URLSearchParams(location.search).get('khach') || '').trim().slice(0, 60);
+if (khach) {
+  document.querySelectorAll('.khach').forEach(e => { e.textContent = khach; });   // textContent: an toàn, không chèn được mã
+}
 
 // Tự cuộn: tăng số 1 để cuộn nhanh hơn, tăng số 40 để cuộn chậm hơn
 let hen = null;
@@ -147,27 +202,20 @@ let o = '<span></span>'.repeat(4);
 // Âm lịch: 01-07/01 là 24-30/11, từ 08/01 là mùng 1 tháng 12
 for (let d = 1; d <= 31; d++) {
   const am = d < 8 ? d + 23 : d - 7;
-  o += `<span class="${d === 18 || d === 19 ? 'ngay' : ''}">${d}<small>${d === 8 ? '1/12' : am}</small></span>`;
+  o += `<span class="${d === 18 ? 'ngay' : d === 19 ? 'ngay2' : ''}">${d}<small>${d === 8 ? '1/12' : am}</small></span>`;
 }
 $('lich').insertAdjacentHTML('beforeend', o);
 
+// Đếm ngược đến 17:00 ngày 18/01/2027 (giờ Việt Nam)
+const GIO_CUOI = new Date('2027-01-18T17:00:00+07:00');
 function dem(){
-  const s = Math.max(0, Math.floor((new Date('2027-01-19T00:00:00+07:00') - Date.now()) / 1000));
+  const s = Math.max(0, Math.floor((GIO_CUOI - Date.now()) / 1000));
+  if (s === 0) { $('dem').textContent = 'Hẹn gặp bạn trong ngày vui của chúng mình!'; return; }
   $('dem').innerHTML = [[s/86400,'ngày'],[s/3600%24,'giờ'],[s/60%60,'phút'],[s%60,'giây']]
     .map(([v,n]) => `<div><b>${Math.floor(v)}</b>${n}</div>`).join('');
 }
 dem(); setInterval(dem, 1000);
 
-$('form').onsubmit = async e => {
-  e.preventDefault();
-  if (!LINK_NHAN) { $('kq').textContent = 'Chưa gửi được: thiệp chưa được kết nối nơi nhận phản hồi.'; return; }
-  $('kq').textContent = 'Đang gửi…';
-  try {
-    await fetch(LINK_NHAN, {method:'POST', mode:'no-cors', body:new URLSearchParams(new FormData(e.target))});
-    $('kq').textContent = 'Đã gửi. Cảm ơn bạn!';
-    e.target.reset();
-  } catch { $('kq').textContent = 'Chưa gửi được, vui lòng kiểm tra mạng và thử lại.'; }
-};
 </script>
 </body>
 </html>
